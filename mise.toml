@@ -1,0 +1,4 @@
+[tools]
+tuist = "4.215.0"
+swiftlint = "0.58.2"
+swiftformat = "0.61.0"

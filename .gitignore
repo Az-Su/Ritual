@@ -1,0 +1,14 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+.build/
+
+# Генерирует Tuist
+*.xcodeproj
+*.xcworkspace
+Derived/
+Tuist/.build/
+
+.mise.local.toml
+.claude/settings.local.json

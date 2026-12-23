@@ -1,0 +1,32 @@
+excluded:
+  - Derived
+  - .build
+  - Tuist/.build
+
+opt_in_rules:
+  - empty_string
+  - explicit_init
+  - first_where
+  - force_unwrapping
+  - last_where
+  - redundant_nil_coalescing
+  - sorted_first_last
+  - toggle_bool
+  - vertical_parameter_alignment_on_call
+
+force_unwrapping: error
+force_cast: error
+force_try: error
+
+line_length:
+  warning: 120
+  error: 160
+  ignores_comments: true
+  ignores_urls: true
+
+identifier_name:
+  min_length: 2
+  excluded: [id, x, y, s, m, l]
+
+disabled_rules:
+  - trailing_comma
