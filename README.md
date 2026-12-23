@@ -14,22 +14,22 @@
 > no third-party dependencies. The interface and docs are in Russian.*
 
 <p align="center">
-  <a href="Docs/Screenshots"><picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Docs/Screenshots/today-dark.webp">
     <img src="Docs/Screenshots/today-light.webp" width="24%" alt="Экран «Сегодня»: две привычки закрыты, две залиты цветом частично">
-  </picture></a>
-  <a href="Docs/Screenshots"><picture>
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Docs/Screenshots/complete-dark.webp">
     <img src="Docs/Screenshots/complete-light.webp" width="24%" alt="Закрытый день: все карточки и фон экрана в цвете">
-  </picture></a>
-  <a href="Docs/Screenshots"><picture>
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Docs/Screenshots/detail-dark.webp">
     <img src="Docs/Screenshots/detail-light.webp" width="24%" alt="Детали привычки: серия 21 день, статистика и карта за год">
-  </picture></a>
-  <a href="Docs/Screenshots"><picture>
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Docs/Screenshots/editor-dark.webp">
     <img src="Docs/Screenshots/editor-light.webp" width="24%" alt="Редактор: название, цвет, иконка, цель на день и дни недели">
-  </picture></a>
+  </picture>
 </p>
 
 ## Что умеет
